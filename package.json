@@ -1,5 +1,6 @@
 {
   "name": "@aesoteric/action-dist",
+  "version": "1.0.1",
   "private": true,
   "type": "module"
 }
