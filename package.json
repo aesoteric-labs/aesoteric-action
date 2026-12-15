@@ -1,0 +1,5 @@
+{
+  "name": "@aesoteric/action-dist",
+  "private": true,
+  "type": "module"
+}
